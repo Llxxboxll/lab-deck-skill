@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+out/
+samples/
+images/
+assets/emblems/*
+!assets/emblems/.gitkeep
+*.pptx
+*.ppt
+*.pdf
+*.zip
+.DS_Store
+Thumbs.db
